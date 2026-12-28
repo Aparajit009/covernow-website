@@ -1,0 +1,9 @@
+body { margin: 0; }
+a { color: #a63f43; }
+a:hover { color: #05225f; }
+input, select, textarea, button { font: inherit; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid #b0484a; outline-offset: 3px; }
+button[aria-pressed="true"] { background: #05225f; color: #ffffff; }
+button[aria-pressed="false"] { background: #ffffff; color: #0b1530; }
+#sent { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
